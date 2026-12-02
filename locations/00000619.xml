@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <atom:link href="https://api-rainfallrecord-app.herokuapp.com/locations/00000619.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sat, 28 Nov 2026 20:59:05 +0000</pubDate>
-    <lastBuildDate>Sat, 28 Nov 2026 20:59:05 +0000</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 22:22:28 +0000</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:22:28 +0000</lastBuildDate>
     <ttl>86400</ttl>
     <title>Windy Hill</title>
     <link>https://api-rainfallrecord-app.herokuapp.com/locations/00000619.xml</link>
@@ -3275,6 +3275,10 @@
     <item>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <description>14.0</description>
+    </item>
+    <item>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description>16.0</description>
     </item>
   </channel>
 </rss>

@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <atom:link href="https://api-rainfallrecord-app.herokuapp.com/locations/00001763.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Wed, 25 Nov 2026 19:46:49 +0000</pubDate>
-    <lastBuildDate>Wed, 25 Nov 2026 19:46:49 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 04:10:58 +0000</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:10:58 +0000</lastBuildDate>
     <ttl>86400</ttl>
     <title>Raukapuka 540</title>
     <link>https://api-rainfallrecord-app.herokuapp.com/locations/00001763.xml</link>
@@ -479,6 +479,10 @@
     <item>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <description>50.0</description>
+    </item>
+    <item>
+      <pubDate>Wed, 2 Dec 2026 00:00:00 +0000</pubDate>
+      <description>27.0</description>
     </item>
   </channel>
 </rss>
