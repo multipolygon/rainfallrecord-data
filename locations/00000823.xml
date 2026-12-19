@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <atom:link href="https://api-rainfallrecord-app.herokuapp.com/locations/00000823.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sat, 12 Dec 2026 14:44:04 +0000</pubDate>
-    <lastBuildDate>Sat, 12 Dec 2026 14:44:04 +0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 05:36:26 +0000</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:36:26 +0000</lastBuildDate>
     <ttl>86400</ttl>
     <title>Finkenstein </title>
     <link>https://api-rainfallrecord-app.herokuapp.com/locations/00000823.xml</link>
@@ -2491,6 +2491,10 @@
     <item>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <description>6.0</description>
+    </item>
+    <item>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>3.0</description>
     </item>
   </channel>
 </rss>
