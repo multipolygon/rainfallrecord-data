@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <atom:link href="https://api-rainfallrecord-app.herokuapp.com/locations/00000892.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Fri, 18 Dec 2026 20:26:06 +0000</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 20:26:06 +0000</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 10:47:12 +0000</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:47:12 +0000</lastBuildDate>
     <ttl>86400</ttl>
     <title>Hardwood </title>
     <link>https://api-rainfallrecord-app.herokuapp.com/locations/00000892.xml</link>
@@ -4883,6 +4883,22 @@
     <item>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>2.5</description>
+    </item>
+    <item>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>53.7</description>
+    </item>
+    <item>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>16.5</description>
+    </item>
+    <item>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>12.0</description>
+    </item>
+    <item>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>38.0</description>
     </item>
   </channel>
 </rss>
